@@ -225,7 +225,7 @@ the replay check fixes it), [the source file is wrong](https://mansidhamne.githu
 Requirements: Python 3.12 and [uv](https://docs.astral.sh/uv/).
 
 ```bash
-git clone https://github.com/mansidhamne/agent-state-recovery.git
+git clone https://github.com/krishnasharma7/agent-state-recovery.git
 cd agent-state-recovery
 uv venv --python 3.12 .venv
 uv pip install --python .venv/bin/python -r requirements.txt
